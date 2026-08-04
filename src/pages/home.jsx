@@ -1,11 +1,12 @@
-function Home(){
+import { useState, useEffect } from "react";
+import Splash from "./splash";
 
-return(
-<div>
-<h1>MindLex Home</h1>
-</div>
-)
-
+function Home() {
+  return (
+    <div>
+      <h1>MindLex Home huu</h1>
+    </div>
+  );
 }
 
 export default Home;

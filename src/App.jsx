@@ -1,10 +1,12 @@
 import { Routes, Route } from "react-router-dom";
-import Splash from "./pages/Splash.jsx";
+import Home from "./pages/home";
+import Login from "./pages/login";
 
 function App() {
   return (
     <Routes>
-      <Route path="/" element={<Splash />} />
+      <Route path="/" element={<Home />} />
+      <Route path="/login" element={<Login />} />
     </Routes>
   );
 }
