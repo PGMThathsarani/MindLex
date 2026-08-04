@@ -1,5 +1,11 @@
-function gamescreen() {
-  return <h1>Game Screen</h1>;
+function GameScreen(){
+
+return(
+<div>
+<h1>Game Screen</h1>
+</div>
+)
+
 }
 
-export default gamescreen;
+export default GameScreen;

@@ -1,5 +1,11 @@
-function home() {
-  return <h1>Home Page</h1>;
+function Home(){
+
+return(
+<div>
+<h1>MindLex Home</h1>
+</div>
+)
+
 }
 
-export default home;
+export default Home;

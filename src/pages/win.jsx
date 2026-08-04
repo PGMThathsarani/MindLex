@@ -1,5 +1,11 @@
-function win() {
-  return <h1>Win Page</h1>;
+function Win(){
+
+return(
+<div>
+<h1>Win</h1>
+</div>
+)
+
 }
 
-export default win;
+export default Win;
