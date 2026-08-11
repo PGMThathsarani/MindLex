@@ -1,5 +1,11 @@
-function history() {
-  return <h1>History Page</h1>;
+function History(){
+
+return(
+<div>
+<h1>History</h1>
+</div>
+)
+
 }
 
-export default history;
+export default History;

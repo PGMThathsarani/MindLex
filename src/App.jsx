@@ -1,25 +1,71 @@
 import { Routes, Route } from "react-router-dom";
-import Navbar from "./components/Navbar";
 
-import Home from "./pages/home";
-import Splash from "./pages/splash";
-import History from "./pages/history";
-import GameScreen from "./pages/gamescreen";
-import Win from "./pages/win";
+import Home from "./pages/Home";
+import GameOverview from "./pages/GameOverview";
+import GameScreen from "./pages/GameScreen";
+import Login from "./pages/Login";
+import Register from "./pages/Register";
+import Unauthorized from "./pages/Unauthorized";
+import History from "./pages/History";
+
+import ProtectedRoute from "./components/ProtectedRoute";
 
 function App() {
   return (
-    <>
-      <Navbar />
+    <Routes>
 
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/splash" element={<Splash />} />
-        <Route path="/history" element={<History />} />
-        <Route path="/game" element={<GameScreen />} />
-        <Route path="/win" element={<Win />} />
-      </Routes>
-    </>
+      {/* ==================== */}
+      {/* PUBLIC ROUTES */}
+      {/* ==================== */}
+
+      <Route
+        path="/"
+        element={<Home />}
+      />
+
+      <Route
+        path="/game/:gameId"
+        element={<GameOverview />}
+      />
+
+      <Route
+        path="/login"
+        element={<Login />}
+      />
+
+      <Route
+        path="/register"
+        element={<Register />}
+      />
+
+      <Route
+        path="/unauthorized"
+        element={<Unauthorized />}
+      />
+
+      {/* ==================== */}
+      {/* PROTECTED ROUTES */}
+      {/* ==================== */}
+
+      <Route
+        path="/game/:gameId/play"
+        element={
+          <ProtectedRoute>
+            <GameScreen />
+          </ProtectedRoute>
+        }
+      />
+
+      <Route
+        path="/history"
+        element={
+          <ProtectedRoute>
+            <History />
+          </ProtectedRoute>
+        }
+      />
+
+    </Routes>
   );
 }
 
